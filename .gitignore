@@ -1,0 +1,5 @@
+# Don't commit personal wallpaper repos configuration
+# repos.txt
+
+# Logs
+*.log

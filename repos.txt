@@ -1,0 +1,24 @@
+# Wallpaper Repository Configuration
+# Add one GitHub or GitLab repository URL per line
+# Lines starting with # are comments and will be ignored
+# 
+# Supported formats:
+#   GitHub:
+#     - https://github.com/owner/repo
+#     - https://github.com/owner/repo.git
+#     - git@github.com:owner/repo.git
+#   GitLab:
+#     - https://gitlab.com/owner/repo
+#     - https://gitlab.com/owner/repo.git
+#     - git@gitlab.com:owner/repo.git
+#
+# Example repositories (uncomment and replace with your own):
+# https://github.com/username/wallpaper-collection-1
+# https://github.com/username/wallpaper-collection-2
+# https://gitlab.com/username/my-wallpapers
+# https://github.com/anotheruser/beautiful-wallpapers
+
+# Add your wallpaper repositories below:
+https://github.com/mylinuxforwork/wallpaper
+https://gitlab.com/dwt1/wallpapers
+
